@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle contact shadow -->
+    <path
+        android:fillColor="#44000000"
+        android:pathData="M54,84L80,71L54,59L28,71Z" />
+    <!-- Isometric Voxel Block - Top Grass Face -->
+    <path
+        android:fillColor="#6EC84E"
+        android:pathData="M54,26L78,39L54,52L30,39Z" />
+    <!-- Top grass highlight pixels -->
+    <path
+        android:fillColor="#9CE27A"
+        android:pathData="M54,29L64,34.5L54,40L44,34.5Z" />
+    <!-- Isometric Voxel Block - Left Earth & Grass Overhang -->
+    <path
+        android:fillColor="#7B4E2D"
+        android:pathData="M30,39L54,52L54,78L30,65Z" />
+    <path
+        android:fillColor="#59A83E"
+        android:pathData="M30,39L54,52L54,58L48,54.8L44,56.5L38,52L34,53L30,48Z" />
+    <!-- Isometric Voxel Block - Right Stone & Ore Face -->
+    <path
+        android:fillColor="#5F6778"
+        android:pathData="M78,39L54,52L54,78L78,65Z" />
+    <path
+        android:fillColor="#489232"
+        android:pathData="M78,39L54,52L54,58L60,55L64,56.8L70,51.5L74,52.5L78,48Z" />
+    <!-- Glowing Diamond Ore flecks on right face -->
+    <path
+        android:fillColor="#38D6FF"
+        android:pathData="M59,61L65,58L65,64L59,67Z" />
+    <path
+        android:fillColor="#BFF6FF"
+        android:pathData="M61,61.5L63.5,60.2L63.5,62.5L61,63.8Z" />
+    <path
+        android:fillColor="#38D6FF"
+        android:pathData="M68,59L73,56.5L73,61L68,63.5Z" />
+    <path
+        android:fillColor="#FFCF66"
+        android:pathData="M38,60L44,63.2L44,68.2L38,65Z" />
+    <path
+        android:fillColor="#FFF0A8"
+        android:pathData="M39.5,61.6L42,62.9L42,64.8L39.5,63.5Z" />
+    <!-- Bold M silhouette floating diamond emblem above top face -->
+    <path
+        android:fillColor="#38D6FF"
+        android:pathData="M54,18L61,27L54,36L47,27Z" />
+    <path
+        android:fillColor="#D9FFFF"
+        android:pathData="M54,20.5L57.5,25.5L54,30L50.5,25.5Z" />
+</vector>

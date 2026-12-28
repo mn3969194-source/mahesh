@@ -1,0 +1,6 @@
+{
+  "name": "Mahesh World",
+  "description": "A 3D voxel block-building game with a Big City, usable axes, unlimited blocks, ores, player customization, and invite links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
